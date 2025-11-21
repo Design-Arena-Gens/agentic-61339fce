@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Professional Experience ? Mental Health Case Management</title>
+  <meta name="description" content="Professional job experience highlighting complex case management and deep knowledge of the Mental Health Act." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Professional Experience</h1>
+      <p class="subtitle">Mental Health Case Management ? Complex Care ? Legislative Expertise</p>
+    </header>
+
+    <article class="experience">
+      <h2>Senior Mental Health Case Manager</h2>
+      <p class="meta">NHS Trust / Local Authority Partnership ? City, Country ? 20XX ? Present</p>
+
+      <p class="summary">
+        Lead case manager overseeing complex and high?risk mental health caseloads, integrating clinical, legal, and social care pathways.
+        Recognized for expert application of the Mental Health Act and associated policy/guidance/legislation, and for facilitating safe,
+        person?centred outcomes through multidisciplinary collaboration.
+      </p>
+
+      <h3>Scope and Responsibilities</h3>
+      <ul class="bullets">
+        <li>Managed a diverse portfolio of complex cases, coordinating assessments, care planning, reviews, and transitions across inpatient, community, and third?sector services.</li>
+        <li>Provided end?to?end case management, including risk formulation, safeguarding actions, and escalation pathways, ensuring timely, lawful, and ethical decision?making.</li>
+        <li>Applied extensive knowledge of the Mental Health Act, Code of Practice, Human Rights Act, and relevant policy/legislation to guide detention, treatment, and discharge planning.</li>
+        <li>Prepared and presented high?quality reports for tribunals, hospital managers? hearings, and court proceedings, evidencing lawful grounds, least?restrictive options, and patient rights.</li>
+        <li>Led multi?agency meetings and MDT discussions, aligning clinical, social care, housing, and legal stakeholders around shared goals and measurable outcomes.</li>
+        <li>Provided and received highly complex, sensitive, and sometimes contentious information with compassion and clarity, adapting communication to patients, carers, and professionals.</li>
+        <li>Negotiated with professionals and families where there was resistance, building consensus through evidence?based rationale, de?escalation, and transparent risk communication.</li>
+        <li>Maintained rigorous documentation, data quality, and information?sharing protocols in line with IG standards and Caldicott principles.</li>
+      </ul>
+
+      <h3>Key Contributions</h3>
+      <ul class="bullets">
+        <li>Strengthened legal compliance and patient rights by embedding best practice from the Mental Health Act Code of Practice into team workflows.</li>
+        <li>Improved continuity of care for complex presentations (e.g., dual diagnosis, forensic histories) by coordinating integrated care pathways across agencies.</li>
+        <li>Supported safer discharge and relapse prevention through collaborative crisis planning and carer engagement.</li>
+        <li>Enhanced multi?agency working by facilitating clear decision records, SMART care plans, and timely information exchange.</li>
+      </ul>
+
+      <h3>Core Skills</h3>
+      <ul class="tags">
+        <li>Complex Case Management</li>
+        <li>Mental Health Act & Code of Practice</li>
+        <li>Safeguarding & Risk Management</li>
+        <li>Tribunal/Legal Reporting</li>
+        <li>Multi?Agency Coordination</li>
+        <li>Trauma?Informed Communication</li>
+        <li>De?escalation & Negotiation</li>
+        <li>Information Governance</li>
+      </ul>
+
+      <div class="actions">
+        <button onclick="window.print()" class="button">Print / Save as PDF</button>
+        <button id="copyBtn" class="button secondary">Copy Text</button>
+      </div>
+    </article>
+  </main>
+
+  <script>
+    const copyBtn = document.getElementById('copyBtn');
+    copyBtn?.addEventListener('click', async () => {
+      const article = document.querySelector('.experience');
+      if (!article) return;
+      const text = article.innerText.replace(/\n\n+/g, '\n\n');
+      try {
+        await navigator.clipboard.writeText(text);
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => (copyBtn.textContent = 'Copy Text'), 1500);
+      } catch (_) {
+        copyBtn.textContent = 'Press Ctrl/Cmd+C to copy';
+      }
+    });
+  </script>
+</body>
+</html>
